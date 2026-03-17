@@ -1,0 +1,38 @@
+/* Siga as orientações no arquivo README para concluir o exercício */
+@media screen and (max-width: 480px){
+    .container{
+        background-color: #000000;
+    }    
+}
+.container {
+    font-family: Arial, sans-serif;
+    padding: 20px;
+    background-color: green;
+    color: blue;
+}
+
+.cabecalho {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: rgb(161, 194, 169);
+}
+
+.titulo {
+    font-weight: bold;
+    font-size: 32px;
+}
+
+.subtitulo {
+    color: rgb(255, 0, 0);
+}
+
+.conteudo {
+    background-color: rgb(131, 137, 223);
+    color: blueviolet;
+}
+
+.conteudo p{
+    font-size: 42px;
+    color: #E4005A;
+}
